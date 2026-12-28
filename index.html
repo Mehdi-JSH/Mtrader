@@ -1,0 +1,20 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Mtrade: a personal charting app for Windows</title><meta name="description" content="Mtrade is a personal Windows charting and trading app made by an individual developer."><link rel="icon" href="icon.png">
+<style>body{margin:0;background:#12161c;color:#dfe6ee;font:17px/1.65 "Segoe UI",system-ui,sans-serif}main{max-width:720px;margin:auto;padding:56px 24px}header{display:flex;gap:20px;align-items:center;margin-bottom:28px}header img{width:84px;height:84px}h1{margin:0;font-size:38px;line-height:1.15}header p{margin:4px 0 0;color:#9aa8b9}h2{font-size:21px;margin:36px 0 8px;color:#e8b04a}ul{padding-left:22px;margin:8px 0}li{margin:6px 0}a{color:#6cc3ef}footer{margin-top:44px;padding-top:18px;border-top:1px solid #2b3441;color:#9aa8b9;font-size:14px}</style></head>
+<body><main>
+<header><img src="icon.png" alt="Mtrade icon"><div><h1>Mtrade</h1><p>A personal charting and trading app for Windows</p></div></header>
+<p>Mtrade is a desktop app I develop as an individual, for my own use. It shows price charts with indicators and drawing tools, tests strategies on past prices, and offers a practice account with simulated money. It is not a company or a commercial service.</p>
+<h2>Connection to cTrader</h2>
+<p>Mtrade uses the cTrader Open API to connect to my own cTrader accounts.</p>
+<ul><li>Sign-in takes place on cTrader's own page. Mtrade never sees the cTrader password.</li><li>Access can be view-only, or view and trade.</li><li>Mtrade does not trade automatically. Every order, change, close and cancellation must be confirmed by the user before it is sent.</li><li>Real-account trading is off each time the app starts, until the user turns it on.</li></ul>
+<h2>Privacy</h2>
+<ul><li>There is no Mtrade server. Account data and orders pass directly between the user's PC and cTrader.</li><li>Account data is used only to show the account and carry out the user's instructions. It is not sold or shared.</li><li>The cTrader app secret and sign-in are stored on the user's PC, encrypted by Windows. They can be deleted in the app at any time.</li><li>For public market prices and news, the app contacts Binance and Yahoo Finance. No cTrader account data is sent to them.</li></ul>
+<h2>Contact</h2>
+<p id="contact">Please open an issue in this project's GitHub repository.</p>
+<footer>Mtrade is an independent project. It is not made or endorsed by cTrader, Spotware or any broker. Nothing here is financial advice. Trading carries a risk of loss.</footer>
+</main><script>
+// Link the contact line to this repository's Issues page when hosted on GitHub Pages
+const u = location.hostname.match(/^([a-z0-9-]+)\.github\.io$/i), r = location.pathname.split('/')[1];
+if (u && r) { const a = document.createElement('a'); a.href = `https://github.com/${u[1]}/${r}/issues`; a.textContent = "open an issue in this project's GitHub repository"; document.getElementById('contact').replaceChildren('Please ', a, '.'); }
+</script></body></html>
